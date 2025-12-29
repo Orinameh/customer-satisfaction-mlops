@@ -1,0 +1,15 @@
+[project]
+name = "customer-satisfaction-mlops"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mlflow>=3.8.1",
+    "numpy>=2.4.0",
+    "pandas>=2.3.3",
+    "pyarrow>=14.0.0",
+    "scikit-learn>=1.8.0",
+    "setuptools>=75.0.0",
+    "zenml[server]>=0.93.0",
+]
